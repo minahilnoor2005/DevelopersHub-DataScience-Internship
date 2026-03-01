@@ -123,8 +123,8 @@ Predict which bank customers are likely to accept a personal loan offer based on
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/minahilnoor2005/DevelopersHub-DataScience-Internship.git
-   cd DevelopersHub-DataScience-Internship
+[   git clone https://github.com/minahilnoor2005/DevelopersHub-DataScience-Internship.git
+   cd DevelopersHub-DataScience-Internship](https://github.com/minahilnoor2005/DevelopersHub-DataScience-Internship)
    ```
 
 2. Install required libraries:
